@@ -18,7 +18,7 @@ El código fuente de AIMWALL no forma parte de este repositorio. No contiene cla
 | Archivo | `AIMWALL.exe` |
 | Tamaño | `6690816` bytes |
 | SHA-256 | `403df65fe4d57fa5e9b6f69a829815f7b1946a8d3d1d10e67dcbeea296591d95` |
-| Publicado (UTC) | `2026-12-26T07:43:00Z` |
+| Publicado (UTC) | `2026-12-26T07:39:13Z` |
 
 `stable.json` es la fuente firmada de la versión vigente. Las versiones 3.06 y anteriores no incluyen el autoactualizador: sus usuarios deben recibir una única vez el ejecutable 3.7.2.0 o posterior. A partir de entonces las actualizaciones se descargan, verifican e instalan automáticamente al reabrir AIMWALL o pulsar «Reiniciar AIMWALL».
 
