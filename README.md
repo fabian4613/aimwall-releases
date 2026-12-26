@@ -13,19 +13,20 @@ El código fuente de AIMWALL no forma parte de este repositorio. No contiene cla
 
 | Dato | Valor |
 | --- | --- |
-| Versión | `3.8.6.0` |
-| Release | [`v3.8.6.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.6.0) |
+| Versión | `3.8.7.0` |
+| Release | [`v3.8.7.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.7.0) |
 | Archivo | `AIMWALL.exe` |
-| Tamaño | `6699008` bytes |
-| SHA-256 | `cd4f61c4c051e521e72a575d63bd37b91ecb05b1f55b9f7dc6d8171f25bab801` |
-| Publicado (UTC) | `2026-12-26T09:37:56Z` |
+| Tamaño | `6711808` bytes |
+| SHA-256 | `d8ca31d8a3dc189f0fab7c8c188e9200fe22d5a5c1a3678ed3151e4ae1b86159` |
+| Publicado (UTC) | `2026-12-26T09:54:13Z` |
 
 `stable.json` es la fuente firmada de la versión vigente. Las versiones 3.06 y anteriores no incluyen el autoactualizador: sus usuarios deben recibir una única vez el ejecutable 3.7.2.0 o posterior. A partir de entonces las actualizaciones se descargan, verifican e instalan automáticamente al reabrir AIMWALL o pulsar «Reiniciar AIMWALL».
 
-## Notas de 3.8.6.0
+## Notas de 3.8.7.0
 
-- Corrige **Vuelo** y **Speed** en personajes R6 como los de Argentinality. En estos cuerpos `Humanoid.HumanoidRootPart` puede quedar vacío y `Model.PrimaryPart` apunta a Head, no a la raíz física; AIMWALL ahora reconoce la raíz correcta y enlaza el cuerpo para Roblox `0.751.0.7511605`.
-- Mantiene los controles de seguridad del personaje y no cambia las builds anteriores.
-- Se añadieron 10 comprobaciones R6 a FlightPhysics (311 en total). La QA local pasó 36/36 suites e InterfaceTests mantuvo 1055 comprobaciones.
-- Incluye el arreglo de detección de jugadores de 3.8.5.0 y el diseño y las mejoras anteriores.
+- Nueva tarjeta **Estado de funciones** en la barra lateral: muestra si **Aimbot**, **ESP / Wall**, **Triggerbot**, **Vuelo** y **Speed** están apagados, listos, activos, en pausa, preparando, no compatibles o con error, y explica el motivo.
+- El estado es honesto con lo observado: Speed solo figura como **Activo** cuando confirma el avance; si el juego tiene jugadores pero no se reconocen los personajes, se avisa en lugar de mostrar «Todo listo».
+- La comprobación de movimiento avisa si el personaje no se puede reconocer durante más de 1,5 segundos y se reanuda automáticamente cuando aparece.
+- No cambia teclas, valores por defecto ni offsets. Se añadieron 206 comprobaciones de estado y 79 de interfaz (InterfaceTests: 1134); la QA local pasa 37/37 suites.
+- Incluye las correcciones de detección de jugadores y de Vuelo/Speed R6 de 3.8.5.0 y 3.8.6.0, además del diseño y las mejoras anteriores.
 - Los clientes de 3.7.2.0 o posteriores reciben esta versión por el canal automático firmado; no hace falta reinstalar a mano.
