@@ -13,11 +13,17 @@ El código fuente de AIMWALL no forma parte de este repositorio. No contiene cla
 
 | Dato | Valor |
 | --- | --- |
-| Versión | `3.7.2.0` |
-| Release | [`v3.7.2.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.7.2.0) |
+| Versión | `3.8.0.0` |
+| Release | [`v3.8.0.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.0.0) |
 | Archivo | `AIMWALL.exe` |
-| Tamaño | `6689280` bytes |
-| SHA-256 | `1d1a0f8535d7ba6c28b31250ba772803e937b783715353629a12a80644fc3854` |
-| Publicado (UTC) | `2026-12-26T07:14:44Z` |
+| Tamaño | `6690816` bytes |
+| SHA-256 | `d23e31b04655066b5efeabbba9bf59cab1cd9050875a87fdd0ec405e201aba9f` |
+| Publicado (UTC) | `2026-12-26T07:32:51Z` |
 
 `stable.json` es la fuente firmada de la versión vigente. Las versiones 3.06 y anteriores no incluyen el autoactualizador: sus usuarios deben recibir una única vez el ejecutable 3.7.2.0 o posterior. A partir de entonces las actualizaciones se descargan, verifican e instalan automáticamente al reabrir AIMWALL o pulsar «Reiniciar AIMWALL».
+
+## Notas de 3.8.0.0
+
+- Wall / ESP vuelve a detectar y dibujar jugadores en Roblox `0.751.0.7511605`, cuya opacidad interna de BasePart usa escala normalizada.
+- Fly y Speed Boost quedan habilitados para esa compilación con los offsets internos de movimiento confirmados en vivo y la variante desplazada del cuerpo físico.
+- Los clientes de 3.7.2.0 reciben esta versión por el canal automático firmado; no hace falta reinstalar a mano.
