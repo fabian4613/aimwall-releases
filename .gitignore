@@ -1,0 +1,9 @@
+# Temporales del publicador
+*.tmp
+*.bak
+
+# Nunca publicar material privado
+*private*
+*.key
+*.pfx
+*.pem
