@@ -13,19 +13,20 @@ El código fuente de AIMWALL no forma parte de este repositorio. No contiene cla
 
 | Dato | Valor |
 | --- | --- |
-| Versión | `3.8.10.0` |
-| Release | [`v3.8.10.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.10.0) |
+| Versión | `3.8.11.0` |
+| Release | [`v3.8.11.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.11.0) |
 | Archivo | `AIMWALL.exe` |
-| Tamaño | `6713856` bytes |
-| SHA-256 | `cfbc10f5a767989d6b28c9ef338156d7ebfee480231001352f10107bcc2ea6b3` |
-| Publicado (UTC) | `2026-12-26T22:23:53Z` |
+| Tamaño | `6714368` bytes |
+| SHA-256 | `2e47f0f8fad8005fbfbdecffa0c3a729acaf8f2368f52bdfe22f06c37082ea6e` |
+| Publicado (UTC) | `2026-12-27T02:41:33Z` |
 
 `stable.json` es la fuente firmada de la versión vigente. Las versiones 3.06 y anteriores no incluyen el autoactualizador: sus usuarios deben recibir una única vez el ejecutable 3.7.2.0 o posterior. A partir de entonces las actualizaciones se descargan, verifican e instalan automáticamente al reabrir AIMWALL o pulsar «Reiniciar AIMWALL».
 
-## Notas de 3.8.10.0
+## Notas de 3.8.11.0
 
-- Cambio pequeño de texto: cuando AIMWALL está al día, Compatibilidad ahora indica que la versión se vuelve a comprobar automáticamente **cada 10 segundos**. El intervalo se comparte en una sola constante.
-- **Prueba automática real:** la 3.8.9.0 detectó sola la 3.8.10.0 cuando GitHub publicó el manifiesto, descargó y verificó el paquete y abrió por sí misma la ventana **Actualización importante** con «AIMWALL 3.8.10.0 está listo». Al pulsar «Reiniciar ahora», AIMWALL se reinició en 3.8.10.0 y vació el paquete pendiente.
-- La ventana de reinicio está disponible desde 3.8.3.0. Las versiones 3.8.9.0 o posteriores consultan cada 10 segundos; las anteriores consultan cada 30 minutos (pueden usar **Buscar actualización** para forzarla). GitHub Raw puede tardar unos minutos en servir un manifiesto recién publicado.
-- QA local: 37/37 suites; InterfaceTests: 1135 comprobaciones; FeatureStatus: 208. Incluye las correcciones de detección y movimiento de 3.8.5.0 a 3.8.9.0.
+- **Aimbot:** al mantener el botón derecho y apuntar directo al cuerpo de un jugador, ahora lo selecciona aunque la parte configurada (por ejemplo, la cabeza) quede fuera del círculo. El círculo sigue buscando objetivos cercanos cuando la mira no está sobre un cuerpo.
+- **Cambio de objetivo:** si el objetivo anterior deja de estar disponible, el jugador apuntado o el más cercano dentro del círculo se elige de inmediato. Se eliminó la pausa de 250 ms sin selección. El objetivo vigente conserva la preferencia mientras siga siendo válido.
+- **Tribus con Zonas visibles:** la parte preferida visible se resuelve aunque quede fuera del círculo cuando el cuerpo está bajo la mira. Se conservan las comprobaciones de mapa, visibilidad, equipo, alcance y exclusiones.
+- **Pruebas:** QA local 37/37 suites; AimRegression 169 comprobaciones (108 simulaciones de seguimiento); CombatAim 288. Sin entrada real al juego.
+- Incluye todas las funciones y correcciones de 3.8.10.0 y anteriores.
 - Los clientes de 3.7.2.0 o posteriores reciben esta versión por el canal automático firmado; no hace falta reinstalar a mano.
