@@ -13,20 +13,20 @@ El código fuente de AIMWALL no forma parte de este repositorio. No contiene cla
 
 | Dato | Valor |
 | --- | --- |
-| Versión | `3.8.11.0` |
-| Release | [`v3.8.11.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.11.0) |
+| Versión | `3.8.12.0` |
+| Release | [`v3.8.12.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.12.0) |
 | Archivo | `AIMWALL.exe` |
-| Tamaño | `6714368` bytes |
-| SHA-256 | `2e47f0f8fad8005fbfbdecffa0c3a729acaf8f2368f52bdfe22f06c37082ea6e` |
-| Publicado (UTC) | `2026-12-27T02:41:33Z` |
+| Tamaño | `6714880` bytes |
+| SHA-256 | `cb747864cc3f2c123009f6f4f8c61f196e85609b7eadff8e065c61510ab473c9` |
+| Publicado (UTC) | `2026-12-27T03:08:00Z` |
 
 `stable.json` es la fuente firmada de la versión vigente. Las versiones 3.06 y anteriores no incluyen el autoactualizador: sus usuarios deben recibir una única vez el ejecutable 3.7.2.0 o posterior. A partir de entonces las actualizaciones se descargan, verifican e instalan automáticamente al reabrir AIMWALL o pulsar «Reiniciar AIMWALL».
 
-## Notas de 3.8.11.0
+## Notas de 3.8.12.0
 
-- **Aimbot:** al mantener el botón derecho y apuntar directo al cuerpo de un jugador, ahora lo selecciona aunque la parte configurada (por ejemplo, la cabeza) quede fuera del círculo. El círculo sigue buscando objetivos cercanos cuando la mira no está sobre un cuerpo.
-- **Cambio de objetivo:** si el objetivo anterior deja de estar disponible, el jugador apuntado o el más cercano dentro del círculo se elige de inmediato. Se eliminó la pausa de 250 ms sin selección. El objetivo vigente conserva la preferencia mientras siga siendo válido.
-- **Tribus con Zonas visibles:** la parte preferida visible se resuelve aunque quede fuera del círculo cuando el cuerpo está bajo la mira. Se conservan las comprobaciones de mapa, visibilidad, equipo, alcance y exclusiones.
-- **Pruebas:** QA local 37/37 suites; AimRegression 169 comprobaciones (108 simulaciones de seguimiento); CombatAim 288. Sin entrada real al juego.
-- Incluye todas las funciones y correcciones de 3.8.10.0 y anteriores.
+- **Seguimiento en movimiento:** el Aimbot estima el avance del objetivo entre muestras y lo suma como feedforward, proporcional a la velocidad de la mira. Corrige el atraso con rivales cercanos que se mueven rápido, también mientras el usuario se desplaza o se desliza. No aumenta la ganancia con el objetivo quieto ni requiere activar «Anticipación de movimiento».
+- **Prueba real en partida:** dos grabaciones de 60 s, antes y después, con Aimbot en velocidad 10 y círculo 103. Excluyendo las primeras 40 muestras de cada tramo, el error medio de seguimiento bajó de 32,1 a 21,4 px; la mediana de 27,4 a 14,6; el percentil 90 de 63,3 a 40,0; los errores de 30 px o menos subieron de 52,2 % a 81,6 % y los mayores de 60 px bajaron de 14,9 % a 4,5 %. Es una comparación real no controlada y no confirma impactos.
+- **Selección:** apuntar directo al cuerpo elige al jugador aunque la parte configurada quede fuera del círculo. Al caer el objetivo se elige en la misma muestra, sin pausa de 250 ms. Si la mira se mantiene 32 ms sobre otro cuerpo, el Aimbot cambia a ese objetivo; un cruce breve no le quita el bloqueo.
+- **Recuperación de retroceso:** se recalibró su respuesta para seguir mejorando el pico y el error junto con el nuevo seguimiento.
+- **Pruebas:** QA local 37/37 suites; SteadyAim 72.269 comprobaciones (54 escenarios nuevos de objetivo móvil), RecoilRecovery 5.772, AimRegression 171, CombatAim 288. Incluye todo lo de 3.8.11.0.
 - Los clientes de 3.7.2.0 o posteriores reciben esta versión por el canal automático firmado; no hace falta reinstalar a mano.
