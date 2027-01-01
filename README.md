@@ -13,14 +13,21 @@ El código fuente de AIMWALL no forma parte de este repositorio. No contiene cla
 
 | Dato | Valor |
 | --- | --- |
-| Versión | `3.8.14.0` |
-| Release | [`v3.8.14.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.14.0) |
+| Versión | `3.8.15.0` |
+| Release | [`v3.8.15.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.15.0) |
 | Archivo | `AIMWALL.exe` |
-| Tamaño | `6716416` bytes |
-| SHA-256 | `f59b6095e91c36c2497181f5593b9bd15755aa7fb33b6132f30d21392740ba03` |
-| Publicado (UTC) | `2026-12-27T04:07:08Z` |
+| Tamaño | `6717440` bytes |
+| SHA-256 | `a38eba5aac4376147442c9850fbbbf3e7c7e17d1e6c19f27af7df5de9624f882` |
+| Publicado (UTC) | `2027-01-01T06:23:17Z` |
 
 `stable.json` es la fuente firmada de la versión vigente. Las versiones 3.06 y anteriores no incluyen el autoactualizador: sus usuarios deben recibir una única vez el ejecutable 3.7.2.0 o posterior. A partir de entonces las actualizaciones se descargan, verifican e instalan automáticamente al reabrir AIMWALL o pulsar «Reiniciar AIMWALL».
+
+## Notas de 3.8.15.0
+
+- **Vuelo y Speed en Roblox 0.751.0.7511608:** el catálogo firmado incorpora los campos internos de movimiento y la app completa el perfil para calibrar Vuelo y Speed en la build nueva.
+- **Layout del cuerpo adaptativo:** el enlace valida el layout desplazado de 0.751.0.7511605/0.751.0.7511608 y el layout anterior usando las copias reales del cuerpo; no autoriza builds sin calibrar.
+- **Pruebas:** QA local 37/37 suites; FlightPhysics 314 (3 nuevas de layout adaptativo); incluye todo lo de 3.8.14.0.
+- Los clientes de 3.7.2.0 o posteriores reciben esta versión por el canal automático firmado; no hace falta reinstalar a mano.
 
 ## Notas de 3.8.14.0
 
