@@ -13,14 +13,22 @@ El código fuente de AIMWALL no forma parte de este repositorio. No contiene cla
 
 | Dato | Valor |
 | --- | --- |
-| Versión | `3.8.15.0` |
-| Release | [`v3.8.15.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.15.0) |
+| Versión | `3.8.16.0` |
+| Release | [`v3.8.16.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.16.0) |
 | Archivo | `AIMWALL.exe` |
-| Tamaño | `6717440` bytes |
-| SHA-256 | `a38eba5aac4376147442c9850fbbbf3e7c7e17d1e6c19f27af7df5de9624f882` |
-| Publicado (UTC) | `2027-01-01T06:23:17Z` |
+| Tamaño | `6718464` bytes |
+| SHA-256 | `f3df1d49dfd56883c0e8a6a46e90557f432b754fc0e03e1a65c392931eb4de94` |
+| Publicado (UTC) | `2027-01-01T06:41:29Z` |
 
 `stable.json` es la fuente firmada de la versión vigente. Las versiones 3.06 y anteriores no incluyen el autoactualizador: sus usuarios deben recibir una única vez el ejecutable 3.7.2.0 o posterior. A partir de entonces las actualizaciones se descargan, verifican e instalan automáticamente al reabrir AIMWALL o pulsar «Reiniciar AIMWALL».
+
+## Notas de 3.8.16.0
+
+- **Reemplaza a 3.8.15.0** y corrige Vuelo y Speed en Roblox 0.751.0.7511608.
+- **Layout inline:** el enlace reconoce las dos copias de posición/velocidad dentro de `Primitive` (0xD4/0x11C y 0xE0/0x128) que usa el cliente actual, además de los layouts anteriores.
+- **Anclaje:** la máscara de anclaje de 0.751.0.7511608 es 2, medida en vivo; el bit 0 que variaba en personajes activos ya no bloquea el enlace.
+- **Pruebas:** QA local 37/37 suites; FlightPhysics 316 (5 nuevas de layout adaptativo e inline); incluye todo lo de 3.8.15.0 y 3.8.14.0.
+- Los clientes de 3.7.2.0 o posteriores reciben esta versión por el canal automático firmado; no hace falta reinstalar a mano.
 
 ## Notas de 3.8.15.0
 
