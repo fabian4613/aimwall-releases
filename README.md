@@ -13,20 +13,28 @@ El código fuente de AIMWALL no forma parte de este repositorio. No contiene cla
 
 | Dato | Valor |
 | --- | --- |
-| Versión | `3.8.17.0` |
-| Release | [`v3.8.17.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.17.0) |
+| Versión | `3.8.18.0` |
+| Release | [`v3.8.18.0`](https://github.com/fabian4613/aimwall-releases/releases/tag/v3.8.18.0) |
 | Archivo | `AIMWALL.exe` |
-| Tamaño | `6718464` bytes |
-| SHA-256 | `61d2a59b8d354e93851f82ea48bdcc9cc41254880056ef32726e434a1dfbc658` |
-| Publicado (UTC) | `2027-01-01T07:13:51Z` |
+| Tamaño | `6717952` bytes |
+| SHA-256 | `0d6b9873f9f61bd6ce247dc92e7f1a6c3d41bb3a53818b078caeb62bdc2c1118` |
+| Publicado (UTC) | `2027-01-01T07:17:35Z` |
 
 `stable.json` es la fuente firmada de la versión vigente. Las versiones 3.06 y anteriores no incluyen el autoactualizador: sus usuarios deben recibir una única vez el ejecutable 3.7.2.0 o posterior. A partir de entonces las actualizaciones se descargan, verifican e instalan automáticamente al reabrir AIMWALL o pulsar «Reiniciar AIMWALL».
+
+## Notas de 3.8.18.0
+
+- **Reemplaza a 3.8.17.0** y habilita **Speed** en Roblox 0.751.0.7511608.
+- **Mismo cuerpo físico medido:** Speed escribe los componentes horizontal X/Z del vector de velocidad física en `body+172` del cuerpo externo de `Primitive+320`; ya no depende de la calibración de interfaz que se cancelaba.
+- **Vuelo** sigue cubierto por la misma medición verificada en vivo.
+- **Pruebas:** QA local 37/37 suites; MovementCompatibility 152.
+- Los clientes de 3.7.2.0 o posteriores reciben esta versión por el canal automático firmado; no hace falta reinstalar a mano.
 
 ## Notas de 3.8.17.0
 
 - **Reemplaza a 3.8.16.0** y corrige Vuelo en Roblox 0.751.0.7511608.
 - **Cuerpo físico correcto:** el enlace usa el cuerpo externo de `Primitive+320` y escribe su velocidad primaria en `+172`; las copias inline de `Primitive` sólo reflejan el estado y la física las ignora.
-- **Vuelo habilitado por medición en vivo:** pulsos continuos cada 8 ms en `body+172` levantaron al personaje en la partida. Vuelo queda cubierto por esa verificación sin depender de la comprobación de interfaz; Speed (ejes Z) sigue requiriendo calibración local.
+- **Vuelo habilitado por medición en vivo:** pulsos continuos cada 8 ms en `body+172` levantaron al personaje en la partida. Vuelo queda cubierto por esa verificación sin depender de la comprobación de interfaz; en 3.8.17.0 Speed todavía requería calibración local (habilitado en 3.8.18.0).
 - **Calibración más tolerante:** antes de cada pulso espera una ventana quieta en lugar de cancelar por teclas sostenidas o movimiento previo.
 - **Pruebas:** QA local 37/37 suites; FlightPhysics 316; MovementCompatibility 152; MovementCalibrationTrial 4013; incluye todo lo de 3.8.16.0 y 3.8.14.0.
 - Los clientes de 3.7.2.0 o posteriores reciben esta versión por el canal automático firmado; no hace falta reinstalar a mano.
